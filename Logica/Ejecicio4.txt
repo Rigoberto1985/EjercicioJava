@@ -1,0 +1,12 @@
+se declara 2 variables de tipo int
+
+se pide al usuario que introdusca un numero
+se pide al usuario que introdusca un segundo numero
+
+con un if se compara que variable1 >= variable2
+y se imprime en pantalla variable1 es mayor
+en otro caso variable2 es mayor
+
+10 >= 15
+imprime en pantalla 15 es mayor que 10
+

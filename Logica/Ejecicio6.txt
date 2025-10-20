@@ -1,0 +1,22 @@
+se declara una variable de tipo int
+
+se pide al usuario introdusca un numero para saber asta donde se va a para el contador
+con un fot se inicializa la variable en 1 y la condición va ser asta variable del for 
+   sea igual a variable1 y que la variable del for ++ inclemente en 1
+
+se imprime en panta 1, 2, 3, 4, etc asta que variable1 = variable del for
+
+dame un numero
+22
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+etc..
+22

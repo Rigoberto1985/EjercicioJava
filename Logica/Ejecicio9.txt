@@ -1,0 +1,11 @@
+se declara 2 variables de tipo entero
+
+se pide al usuario que introduzca su calificación
+se guarda en la variable1
+
+con if se compara variable1 >=60 si la condición se cumple
+se imprime en pantalla tu calificación es aprobatorio
+en otro caso se imprime tu calificación es reprobatoria
+
+59
+tu calificación es Reprobatoria

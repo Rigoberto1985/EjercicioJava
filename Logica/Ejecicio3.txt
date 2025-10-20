@@ -1,0 +1,21 @@
+se declara 2 variables de tipo int
+se pide al usuario que introdusca un numero
+se guarda el numero en la primera variable
+
+en la segunda variable se guarda la división con el signo de % de variable1 % 2 si es igual 0
+  el numero es par de la contrario es impar
+
+se pone una condición si variable 2 es igual a 0 el numero es par
+en otro caso es impar
+
+
+Ejemplo 1           Ejemplo 2         Ejemplo 3
+5 % 2 = 1           33 % 2 = 1        40 % 2 = 0
+es impar            es impar          es par
+
+Ejemplo 4           Ejemplo 5
+20 % 2 = 0          45 % 2 = 1
+es par              es impar
+
+
+ 

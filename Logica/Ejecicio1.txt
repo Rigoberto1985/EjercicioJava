@@ -1,0 +1,8 @@
+Se importa la librería de Scanner
+
+Se pide el nombre al Usuario
+se guarda en la variable nombre
+Se imprime en pantalla "Hola " y se concatena con + la variable 
+    nombre.
+
+Hola Carlos

@@ -1,0 +1,15 @@
+se declara 2 variable de tipo entero
+
+se pide al usuario que introdusca un numero 
+se guarda en la variable declarada
+
+con fir se inicaliza la variable en 1 la condición es que la variable de for sea igual 
+    a la variable declarada se incrementa la variable ++ 1
+dentro del for se realiza la operación de 
+variable 2 = variable 2 + variable del for 
+se imprime en pantalla variable2
+
+dentro del for se realiza la operación 
+variable2 = variable2 + variable del for
+
+fuera del for se imprime en pantalla variable2

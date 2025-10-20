@@ -1,0 +1,15 @@
+se declara 4 variables de tipo entero
+
+se pide al usuario que introduzca un numero
+se guarda en la variable1
+se pide al usuario que introduzca un numero
+se guarda en la variable2
+se pide al usuario que introduzca un numero
+se guarda en la variable3
+
+se suma variable1 + variable2 + varaiable3 / 3
+se guarda la operación en la variable 4
+se imprime en pantalla el promedio es variable 4
+
+70 + 80 + 90 / 3 = 80
+ 

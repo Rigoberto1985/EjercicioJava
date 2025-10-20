@@ -1,0 +1,15 @@
+se declara 2 variables de tipo entero
+
+se pide al usuario que introduzca la temperatura
+se guarda en la variable1
+
+en la variable2 se guarda la operación de (variable1 x 9 /5) + 32
+
+se imprimen en pantalla convertir de Celsius a Fahrenheit es variable2
+
+
+(100 x9/5)+ 32=
+180+ 32 = 212
+F 212
+
+

@@ -1,0 +1,23 @@
+se declara 2 variables de tipo int
+
+se pide al usuario que introdusca un numero para realizar la tabla de multiplicar
+se guarda en la primera variable el numero
+
+con for de inicializa la variable en 1 se pone asta donde va terminar la variable se incrementa
+    la variable en 1
+variable2 = la variable de for * variable1
+se imprimen en pantalla variable del for * variable1 = variable2
+se incrementa la variable del for por 1 
+se imprimen en pantalla variable del for * variable1 = variable2 
+asta que la variable del for sea igual 10
+
+1 x 4 = 4
+2 x 4 = 8
+3 x 4 = 12
+4 x 4 = 16
+5 x 4 = 20
+6 x 4 = 24
+7 x 4 = 28
+8 x 4 = 32
+9 x 4 = 36
+10 x 4 = 40
